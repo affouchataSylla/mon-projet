@@ -21,5 +21,3 @@ responsive.
 - jQuery
 
 ---
-
-##  Structure du projet
