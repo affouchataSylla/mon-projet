@@ -380,7 +380,7 @@ h1 {
         height: 60px;
     }
 }
-/* RESET ET STYLES DE BASE */
+
 * {
     margin: 0;
     padding: 0;
@@ -396,7 +396,6 @@ body {
     padding: 40px 20px;
 }
 
-/* CONTENEUR PRINCIPAL */
 .content-container {
     max-width: 1200px;
     margin: 0 auto;
@@ -419,7 +418,6 @@ body {
     z-index: 1;
 }
 
-/* TITRE PRINCIPAL */
 .main-heading {
     font-size: 3.5rem;
     font-weight: 900;
@@ -473,7 +471,7 @@ body {
     border-color: rgba(214, 204, 204, 0.45);
 }
 
-/* Images dans les blocs */
+
 .secret-img {
     width: 120px;
     height: 120px;
@@ -545,8 +543,6 @@ body {
 }
 
 
-
-/* Nom de l'auteur */
 .testimonial-author {
     font-size: 1.4rem;
     font-weight: bold;
